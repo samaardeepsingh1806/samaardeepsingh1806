@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-label="Build Beyond Limits. Learn, Build, Innovate, Repeat. Samardeep Singh.">
+<title>Build Beyond Limits. Learn, Build, Innovate, Repeat. Samardeep Singh.</title>
+<defs><linearGradient id="rlF-metal" x1="0" x2="1" spreadMethod="reflect"><stop offset="0" stop-color="#8f8d8c"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#CDCBCA"/><animateTransform attributeName="gradientTransform" type="translate" from="-1" to="1" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="rlF-streak" x1="0" x2="1"><stop offset="0" stop-color="#D41514" stop-opacity="0"/><stop offset=".5" stop-color="#D41514"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></linearGradient>
+<radialGradient id="rlF-aura" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D41514" stop-opacity=".35"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></radialGradient>
+<filter id="rlF-glow" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="rlF-grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#CDCBCA" stroke-opacity=".05"/></pattern></defs>
+<rect width="1000" height="240" rx="16" fill="#080808"/><rect width="1000" height="240" rx="16" fill="url(#rlF-grid)"/>
+<ellipse cx="500" cy="120" rx="420" ry="110" fill="url(#rlF-aura)"><animate attributeName="opacity" values=".6;1;.6" dur="5s" repeatCount="indefinite"/></ellipse>
+<rect x="60" y="34" width="880" height="2" fill="url(#rlF-streak)" opacity=".4"/>
+<rect x="-240" y="33" width="240" height="4" rx="2" fill="url(#rlF-streak)" filter="url(#rlF-glow)"><animate attributeName="x" from="-240" to="1000" dur="5s" repeatCount="indefinite"/></rect>
+<text x="500" y="110" text-anchor="middle" font-size="50" font-weight="900" letter-spacing="3" textLength="760" lengthAdjust="spacingAndGlyphs" fill="url(#rlF-metal)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">BUILD BEYOND LIMITS.</text>
+<text x="500" y="158" text-anchor="middle" font-size="20" letter-spacing="6" fill="#CDCBCA" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">Learn · Build · Innovate · Repeat</text>
+<rect x="400" y="176" width="200" height="2" fill="#D41514" filter="url(#rlF-glow)"><animate attributeName="opacity" values="1;.45;1" dur="3s" repeatCount="indefinite"/></rect>
+<text x="500" y="212" text-anchor="middle" font-size="16" font-weight="700" letter-spacing="10" fill="#D41514" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">SAMARDEEP SINGH</text>
+<rect x="1" y="1" width="998" height="238" rx="15" fill="none" stroke="#CDCBCA" stroke-opacity=".35" stroke-width="1.5"/></svg>

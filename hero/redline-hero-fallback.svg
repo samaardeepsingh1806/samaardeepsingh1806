@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-label="Samardeep Singh - Build Beyond Limits. Software Engineering, Full Stack, AI/ML">
+<title>Samardeep Singh - Build Beyond Limits</title>
+<defs>
+<linearGradient id="rlH2-metal" x1="0" x2="1" spreadMethod="reflect"><stop offset="0" stop-color="#8f8d8c"/><stop offset=".4" stop-color="#CDCBCA"/><stop offset=".5" stop-color="#fff"/><stop offset=".6" stop-color="#CDCBCA"/><stop offset="1" stop-color="#8f8d8c"/><animateTransform attributeName="gradientTransform" type="translate" from="-1" to="1" dur="8s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="rlH2-chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset=".2" stop-color="#d9d7d6"/><stop offset=".32" stop-color="#101010"/><stop offset=".55" stop-color="#050505"/><stop offset=".78" stop-color="#7a1010"/><stop offset=".9" stop-color="#D41514"/><stop offset="1" stop-color="#1a0505"/></linearGradient>
+<linearGradient id="rlH2-visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303030"/><stop offset=".45" stop-color="#030303"/><stop offset="1" stop-color="#1c0606"/></linearGradient>
+<linearGradient id="rlH2-sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rlH2-st" x1="0" x2="1"><stop offset="0" stop-color="#D41514" stop-opacity="0"/><stop offset="1" stop-color="#D41514"/></linearGradient>
+<radialGradient id="rlH2-aura" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D41514" stop-opacity=".5"/><stop offset=".55" stop-color="#D41514" stop-opacity=".12"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></radialGradient>
+<radialGradient id="rlH2-floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D41514" stop-opacity=".6"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></radialGradient>
+<radialGradient id="rlH2-vig" cx=".5" cy=".5" r=".8"><stop offset=".6" stop-color="#080808" stop-opacity="0"/><stop offset="1" stop-color="#080808" stop-opacity=".9"/></radialGradient>
+<pattern id="rlH2-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#CDCBCA" stroke-opacity=".05"/></pattern>
+<filter id="rlH2-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="rlH2-sil"><path d="M790 120C842 120 862 162 860 210C858 256 828 280 790 280C752 280 722 256 720 210C718 162 738 120 790 120Z"/><rect x="756" y="268" width="68" height="62"/><path d="M610 420C620 350 690 322 790 322C890 322 960 350 970 420Z"/><ellipse cx="672" cy="352" rx="46" ry="30"/><ellipse cx="908" cy="352" rx="46" ry="30"/></clipPath>
+<clipPath id="rlH2-frame"><rect width="1000" height="440" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#rlH2-frame)">
+<rect width="1000" height="440" fill="#080808"/>
+<rect width="1000" height="440" fill="url(#rlH2-grid)"/>
+<ellipse cx="790" cy="230" rx="330" ry="260" fill="url(#rlH2-aura)"><animate attributeName="opacity" values=".7;1;.7" dur="5s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="790" cy="215" rx="190" ry="190" fill="none" stroke="#D41514" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="140 60 20 60" transform="rotate(0 790 215)"><animateTransform attributeName="transform" type="rotate" from="0 790 215" to="360 790 215" dur="40s" repeatCount="indefinite"/></ellipse><ellipse cx="790" cy="215" rx="158" ry="158" fill="none" stroke="#CDCBCA" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 10" transform="rotate(30 790 215)"><animateTransform attributeName="transform" type="rotate" from="30 790 215" to="-330 790 215" dur="55s" repeatCount="indefinite"/></ellipse><ellipse cx="790" cy="215" rx="222" ry="86" fill="none" stroke="#D41514" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="90 40" transform="rotate(-20 790 215)"><animateTransform attributeName="transform" type="rotate" from="-20 790 215" to="340 790 215" dur="48s" repeatCount="indefinite"/></ellipse><ellipse cx="790" cy="215" rx="250" ry="250" fill="none" stroke="#CDCBCA" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="2 14" transform="rotate(0 790 215)"><animateTransform attributeName="transform" type="rotate" from="0 790 215" to="-360 790 215" dur="70s" repeatCount="indefinite"/></ellipse>
+<rect x="-260" y="60" width="260" height="2" fill="url(#rlH2-st)"><animate attributeName="x" from="-260" to="1000" dur="7s" begin="0s" repeatCount="indefinite"/></rect><rect x="-260" y="352" width="260" height="2" fill="url(#rlH2-st)"><animate attributeName="x" from="-260" to="1000" dur="9s" begin="2.5s" repeatCount="indefinite"/></rect><rect x="-260" y="150" width="260" height="2" fill="url(#rlH2-st)"><animate attributeName="x" from="-260" to="1000" dur="11s" begin="5s" repeatCount="indefinite"/></rect>
+<!--ROBOT-START--><g id="rlH2-robot">
+<ellipse cx="790" cy="408" rx="170" ry="16" fill="url(#rlH2-floor)"/>
+<g clip-path="url(#rlH2-sil)">
+<path d="M610 420C620 350 690 322 790 322C890 322 960 350 970 420Z" fill="url(#rlH2-chrome)"/>
+<rect x="756" y="268" width="68" height="62" fill="url(#rlH2-chrome)"/>
+<path d="M790 120C842 120 862 162 860 210C858 256 828 280 790 280C752 280 722 256 720 210C718 162 738 120 790 120Z" fill="url(#rlH2-chrome)"/>
+<ellipse cx="672" cy="352" rx="46" ry="30" fill="url(#rlH2-chrome)"/><ellipse cx="908" cy="352" rx="46" ry="30" fill="url(#rlH2-chrome)"/>
+<path d="M790 322V420M730 340C750 362 770 372 790 372C810 372 830 362 850 340" fill="none" stroke="#080808" stroke-opacity=".7" stroke-width="2"/>
+<path d="M760 280H820M762 292H818M764 304H816" stroke="#080808" stroke-opacity=".6" stroke-width="2"/>
+<path d="M734 196C748 182 832 182 846 196C852 218 842 238 790 244C738 238 728 218 734 196Z" fill="url(#rlH2-visor)" stroke="#CDCBCA" stroke-opacity=".5"/>
+<rect x="752" y="209" width="76" height="5" rx="2.5" fill="#D41514" filter="url(#rlH2-glow)"><animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/></rect>
+<path d="M742 150C760 128 800 122 836 140" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+<path d="M728 240C730 262 752 276 790 278" fill="none" stroke="#D41514" stroke-opacity=".8" stroke-width="3"/>
+<path d="M852 170C858 200 856 236 836 262" fill="none" stroke="#D41514" stroke-width="4" stroke-opacity=".9" filter="url(#rlH2-glow)"/>
+<circle cx="716" cy="214" r="13" fill="url(#rlH2-chrome)" stroke="#CDCBCA" stroke-opacity=".6"/><circle cx="716" cy="214" r="4" fill="#D41514"/><circle cx="864" cy="214" r="13" fill="url(#rlH2-chrome)" stroke="#CDCBCA" stroke-opacity=".6"/><circle cx="864" cy="214" r="4" fill="#D41514"/>
+<circle cx="790" cy="372" r="15" fill="#080808" stroke="#D41514" stroke-width="2.5" filter="url(#rlH2-glow)"><animate attributeName="stroke-opacity" values="1;.45;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="790" cy="372" r="5" fill="#D41514"><animate attributeName="r" values="5;7;5" dur="4s" repeatCount="indefinite"/></circle>
+<path d="M610 420C620 350 690 322 790 322C890 322 960 350 970 420" fill="none" stroke="#CDCBCA" stroke-opacity=".7" stroke-width="2"/>
+<rect x="-120" y="100" width="70" height="340" fill="url(#rlH2-sheen)" transform="rotate(18 790 260)"><animate attributeName="x" from="560" to="900" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="600" y="100" width="380" height="3" fill="#D41514" fill-opacity=".8" filter="url(#rlH2-glow)"><animate attributeName="y" values="110;400;110" dur="9s" repeatCount="indefinite"/></rect>
+</g></g><!--ROBOT-END-->
+<circle cx="640" cy="380" r="2" fill="#D41514"><animate attributeName="cy" values="380;310;380" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="9s" repeatCount="indefinite"/></circle><circle cx="700" cy="400" r="1.5" fill="#CDCBCA"><animate attributeName="cy" values="400;330;400" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="11s" repeatCount="indefinite"/></circle><circle cx="880" cy="390" r="2" fill="#D41514"><animate attributeName="cy" values="390;320;390" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="10s" repeatCount="indefinite"/></circle><circle cx="930" cy="370" r="1.5" fill="#CDCBCA"><animate attributeName="cy" values="370;300;370" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="8s" repeatCount="indefinite"/></circle><circle cx="560" cy="330" r="1.5" fill="#CDCBCA"><animate attributeName="cy" values="330;260;330" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="12s" repeatCount="indefinite"/></circle><circle cx="400" cy="390" r="1.5" fill="#D41514"><animate attributeName="cy" values="390;320;390" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="13s" repeatCount="indefinite"/></circle>
+<rect width="1000" height="440" fill="url(#rlH2-vig)"/>
+<g>
+<animate attributeName="opacity" from="0" to="1" dur="1.4s" fill="freeze"/>
+<text x="56" y="104" font-size="13" letter-spacing="6" fill="#D41514" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">REDLINE 2.0 // CINEMATIC AI EDITION</text>
+<text x="52" y="188" font-size="86" font-weight="900" textLength="470" lengthAdjust="spacingAndGlyphs" fill="url(#rlH2-metal)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">SAMARDEEP</text>
+<text x="52" y="268" font-size="86" font-weight="900" textLength="300" lengthAdjust="spacingAndGlyphs" fill="#D41514" filter="url(#rlH2-glow)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">SINGH<animate attributeName="opacity" values="1;.82;1" dur="4s" repeatCount="indefinite"/></text>
+<rect x="56" y="288" width="0" height="3" rx="1.5" fill="#D41514" filter="url(#rlH2-glow)"><animate attributeName="width" from="0" to="330" dur="1.6s" begin=".6s" fill="freeze"/></rect>
+<text x="56" y="328" font-size="18" fill="#CDCBCA" textLength="440" lengthAdjust="spacing" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">Software Engineering · Full Stack · AI/ML</text>
+<text x="56" y="376" font-size="24" font-weight="800" letter-spacing="5" fill="#CDCBCA" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">BUILD BEYOND <tspan fill="#D41514">LIMITS.</tspan></text>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="438" rx="15" fill="none" stroke="#CDCBCA" stroke-opacity=".4" stroke-width="1.5"/>
+</svg>

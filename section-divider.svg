@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" role="img" aria-label="Section divider">
+<defs><linearGradient id="rlD-g" x1="0" x2="1"><stop offset="0" stop-color="#D41514" stop-opacity="0"/><stop offset=".5" stop-color="#D41514"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></linearGradient>
+<linearGradient id="rlD-s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="60" y="11" width="880" height="2" fill="url(#rlD-g)" opacity=".55"/>
+<rect x="40" y="10" width="120" height="4" rx="2" fill="url(#rlD-s)" opacity=".8"><animate attributeName="x" from="40" to="840" dur="4s" repeatCount="indefinite"/></rect>
+<path d="M500 3L509 12L500 21L491 12Z" fill="#080808" stroke="#D41514" stroke-width="1.5"/></svg>

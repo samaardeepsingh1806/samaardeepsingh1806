@@ -1,0 +1,25 @@
+<!-- REDLINE 3.0 hero overlay (rlH3). Paste just before the final </svg> of your redline-hero.svg -->
+<svg x="0" y="0" width="100%" height="100%" viewBox="0 0 1000 440" preserveAspectRatio="none" pointer-events="none">
+<defs>
+<radialGradient id="rlH3-aura" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#D41514" stop-opacity=".35"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></radialGradient>
+<linearGradient id="rlH3-sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rlH3-streak" x1="0" x2="1"><stop offset="0" stop-color="#D41514" stop-opacity="0"/><stop offset="1" stop-color="#D41514"/></linearGradient>
+<linearGradient id="rlH3-scan" x1="0" x2="1"><stop offset="0" stop-color="#D41514" stop-opacity="0"/><stop offset=".5" stop-color="#D41514" stop-opacity=".9"/><stop offset="1" stop-color="#D41514" stop-opacity="0"/></linearGradient>
+<clipPath id="rlH3-r"><rect x="560" y="0" width="440" height="440"/></clipPath>
+</defs>
+<ellipse cx="800" cy="230" rx="300" ry="230" fill="url(#rlH3-aura)"><animate attributeName="opacity" values="0;.55;0" dur="6s" repeatCount="indefinite"/></ellipse>
+<g fill="none" stroke="#D41514">
+<ellipse cx="800" cy="220" rx="200" ry="200" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="90 40 10 40"><animateTransform attributeName="transform" type="rotate" from="0 800 220" to="360 800 220" dur="50s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="800" cy="220" rx="170" ry="170" stroke="#CDCBCA" stroke-opacity=".25" stroke-dasharray="3 12"><animateTransform attributeName="transform" type="rotate" from="360 800 220" to="0 800 220" dur="70s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="800" cy="220" rx="236" ry="90" stroke-opacity=".35" stroke-dasharray="70 40" transform="rotate(-22 800 220)"><animate attributeName="stroke-dashoffset" from="0" to="-440" dur="30s" repeatCount="indefinite"/></ellipse>
+</g>
+<g clip-path="url(#rlH3-r)">
+<rect x="-80" y="-20" width="70" height="480" fill="url(#rlH3-sheen)" transform="rotate(18 800 220)"><animate attributeName="x" from="520" to="1000" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="560" y="80" width="440" height="2" fill="url(#rlH3-scan)"><animate attributeName="y" values="70;420;70" dur="12s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="-260" y="40" width="260" height="2" fill="url(#rlH3-streak)"><animate attributeName="x" from="-260" to="1000" dur="8s" repeatCount="indefinite"/></rect>
+<rect x="-260" y="400" width="260" height="2" fill="url(#rlH3-streak)"><animate attributeName="x" from="-260" to="1000" dur="11s" begin="3s" repeatCount="indefinite"/></rect>
+<circle cx="640" cy="390" r="1.8" fill="#D41514"><animate attributeName="cy" values="390;320;390" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="400" r="1.5" fill="#CDCBCA"><animate attributeName="cy" values="400;330;400" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="720" cy="410" r="1.5" fill="#CDCBCA"><animate attributeName="cy" values="410;340;410" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="13s" repeatCount="indefinite"/></circle>
+</svg>
