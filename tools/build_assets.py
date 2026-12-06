@@ -183,7 +183,7 @@ for i, (ic, ti, ds, lg, st, repo) in enumerate(pr, 1):
         if l in ("pandas-original", "scikitlearn-original"): s += f'<rect x="{x+5}" y="151" width="30" height="30" rx="6" fill="#EDEBEA"/>'
         s += logo(l, x + 8, 154, 24, f"{sl}{j}-", light=(l == "express-original"))
     s += f'<text x="186" y="171" font-size="14" fill="{R}" {M}>{st}</text>'
-    s += f'<rect x="588" y="140" width="188" height="44" rx="10" fill="#101010" stroke="{R}" stroke-width="1.6"><animate attributeName="stroke-opacity" values="1;.45;1" dur="3.4s" repeatCount="indefinite"/></rect>' + octocat(604, 151, 22, "o") + f'<text x="636" y="167" font-size="11" font-weight="700" letter-spacing="0.5" fill="{S}" {F}>VIEW REPOSITORY</text></svg>'
+    s += f'<rect x="588" y="140" width="188" height="44" rx="10" fill="#101010" stroke="{R}" stroke-width="1.6"><animate attributeName="stroke-opacity" values="1;.45;1" dur="3.4s" repeatCount="indefinite"/></rect>' + octocat(604, 151, 22, "o") + f'<text x="636" y="167" font-size="12" font-weight="700" letter-spacing="1" textLength="126" lengthAdjust="spacingAndGlyphs" fill="#CDCBCA" font-family="Arial,sans-serif">VIEW REPOSITORY</text></svg>'
     w(f"projects/project-{i}.svg", s)
 
 # ---------- certifications ----------
